@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 배포 도메인: https://hongseonglawyer.github.io/ -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://hongseonglawyer.github.io/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/attorney-portrait.jpg</image:loc>
+      <image:title>방재웅 변호사 대표 프로필</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/office-consulting.jpg</image:loc>
+      <image:title>방재웅 변호사 법률사무소 상담실</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/place-1st-kimchang.jpg</image:loc>
+      <image:title>방재웅 변호사 대표 프로필 — 전) 김&amp;장 변호사, 공인회계사·세무사 자격 보유</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/place-2nd-summary.jpg</image:loc>
+      <image:title>대표변호사 방재웅 핵심 요약 카드 — 경력·자격·관할</image:title>
+    </image:image>
+  </url>
+</urlset>

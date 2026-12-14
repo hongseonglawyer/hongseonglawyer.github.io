@@ -1,5 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="방재웅 변호사 법률사무소">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="홍성 변호사 방재웅">
   <rect width="64" height="64" fill="#0F1E36"/>
   <rect x="4.5" y="4.5" width="55" height="55" fill="none" stroke="#C5A059" stroke-width="2"/>
-  <text x="32" y="44" text-anchor="middle" font-family="'Noto Serif KR','Noto Serif CJK KR',serif" font-size="34" font-weight="600" fill="#C5A059">법</text>
+  <g fill="none" stroke="#C5A059" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 15v34"/>
+    <path d="M24 49h16"/>
+    <path d="M13 21h38"/>
+    <path d="M19 21 13 34h12z"/>
+    <path d="M45 21 39 34h12z"/>
+    <path d="M13 34q6 8 12 0"/>
+    <path d="M39 34q6 8 12 0"/>
+  </g>
+  <circle cx="32" cy="14" r="3" fill="#C5A059"/>
 </svg>
+
+

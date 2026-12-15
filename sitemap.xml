@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 배포 도메인: https://hongseonglawyer.github.io/ -->
+<!-- 배포 도메인: https://hongseonglawyer.github.io/ · 최종 갱신 2026-12-15 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
@@ -22,6 +22,64 @@
     <image:image>
       <image:loc>https://hongseonglawyer.github.io/assets/place-2nd-summary.jpg</image:loc>
       <image:title>대표변호사 방재웅 핵심 요약 카드 — 경력·자격·관할</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hongseonglawyer.github.io/criminal.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/attorney-portrait.jpg</image:loc>
+      <image:title>홍성 형사전문 변호사 방재웅</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hongseonglawyer.github.io/divorce.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/attorney-portrait-smile.jpg</image:loc>
+      <image:title>홍성 이혼·가사 변호사 방재웅</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hongseonglawyer.github.io/civil-realestate.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/office-meeting.jpg</image:loc>
+      <image:title>홍성 민사·부동산 변호사 방재웅 사무소</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hongseonglawyer.github.io/tax-corporate.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hongseonglawyer.github.io/yesan-naepo.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hongseonglawyer.github.io/boryeong-seocheon.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hongseonglawyer.github.io/about.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://hongseonglawyer.github.io/assets/attorney-portrait-smile.jpg</image:loc>
+      <image:title>홍성 변호사 방재웅 프로필</image:title>
     </image:image>
   </url>
 </urlset>

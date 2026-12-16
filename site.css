@@ -549,3 +549,27 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
   .prose p{font-size:15.6px}
   .side .r{grid-template-columns:1fr;gap:2px}
 }
+
+/* ============ Reviews (실제 후기) ============ */
+.reviews-grid{display:grid;grid-template-columns:1.5fr .5fr;gap:22px;align-items:start}
+.review{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:34px 36px 28px}
+.review-stars{color:var(--gold);font-size:15px;letter-spacing:.18em;margin-bottom:14px}
+.review-stars span{font-family:var(--serif);font-size:17px;letter-spacing:0;margin-left:6px;color:var(--navy)}
+.review blockquote{margin:0;font-family:var(--serif);font-size:16.5px;line-height:1.98;color:#23262C;letter-spacing:-0.01em}
+.review cite{display:block;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-style:normal;font-size:13px;line-height:1.78;color:var(--muted)}
+.review cite b{color:var(--navy);font-weight:600}
+.review cite a{border-bottom:1px solid var(--gold-dim)}
+.review-mini{background:var(--ivory);border:1px solid var(--line);padding:22px 24px;font-size:13.4px;line-height:1.78;color:var(--muted)}
+.review-mini b{display:block;color:var(--navy);font-family:var(--serif);font-size:15px;margin-bottom:8px}
+.review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+@media (max-width:1080px){.reviews-grid{grid-template-columns:1fr}}
+@media (max-width:760px){.review{padding:26px 22px}.review blockquote{font-size:15.6px;line-height:1.94}}
+
+/* 밝은 배경용 라인 버튼 */
+.btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+@media (max-width:760px){.review-actions .btn{width:100%}}
+
+/* 2열 배치 (위촉 이력 등) */
+.areas.two{grid-template-columns:repeat(2,1fr)}
+@media (max-width:760px){.areas.two{grid-template-columns:1fr}}

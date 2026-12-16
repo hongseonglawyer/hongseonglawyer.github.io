@@ -437,6 +437,32 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
   .about-photo{max-width:460px}
   .cta-in{grid-template-columns:1fr;gap:28px}
 }
+/* 밝은 배경용 라인 버튼 */
+.btn-line{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+/* ============ Reviews (실제 후기) ============ */
+.reviews{display:grid;grid-template-columns:1.5fr .5fr;gap:22px;align-items:start}
+.review{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:34px 36px 28px}
+.review-stars{color:var(--gold);font-size:15px;letter-spacing:.18em;margin-bottom:14px}
+.review-stars span{font-family:var(--serif);font-size:17px;letter-spacing:0;margin-left:6px;color:var(--navy)}
+.review blockquote{margin:0;font-family:var(--serif);font-size:16.5px;line-height:1.98;color:#23262C;letter-spacing:-0.01em}
+.review cite{display:block;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-style:normal;font-size:13px;line-height:1.78;color:var(--muted)}
+.review cite b{color:var(--navy);font-weight:600}
+.review cite a{border-bottom:1px solid var(--gold-dim)}
+.review-mini{background:var(--ivory);border:1px solid var(--line);padding:22px 24px;font-size:13.4px;line-height:1.78;color:var(--muted)}
+.review-mini b{display:block;color:var(--navy);font-family:var(--serif);font-size:15px;margin-bottom:8px}
+.review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+/* ============ Recommend grid ============ */
+.rgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.rgrid li{background:#fff;border:1px solid var(--line);padding:22px 20px;display:flex;flex-direction:column}
+.rgrid .n{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:600}
+.rgrid b{display:block;font-family:var(--serif);font-size:16px;color:var(--navy);margin-top:9px;line-height:1.5}
+.rgrid .d{display:block;margin-top:9px;font-size:12.9px;line-height:1.68;color:var(--muted)}
+.rhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+@media (max-width:1080px){
+  .rgrid{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:1fr}
+}
 @media (max-width:760px){
   body{font-size:16.5px}
   .wrap{padding:0 20px}
@@ -482,6 +508,9 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
   .visit-phone{font-size:23px;flex-direction:column;align-items:flex-start;gap:1px;margin-top:2px}
   .visit-phone small{font-size:11px}
   .case .result{font-size:22px}
+  .rgrid{grid-template-columns:1fr;gap:10px}
+  .review{padding:26px 22px}
+  .review blockquote{font-size:15.6px;line-height:1.94}
   .cta-in{padding:52px 0}
   .footer-top{grid-template-columns:1fr;gap:28px}
   .footer .brand-name{white-space:normal;font-size:14px}
@@ -515,6 +544,8 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
       <a href="#about">대표변호사</a>
       <a href="#practice">업무분야</a>
       <a href="#pages">전문 페이지</a>
+      <a href="recommend.html">추천 기준</a>
+      <a href="#reviews">실제 후기</a>
       <a href="#cases">승소사례</a>
       <a href="#area">지역별 상담</a>
       <a href="#faq">상담 안내</a>
@@ -529,12 +560,14 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
   </div>
   <div class="mobile-nav" id="mobileNav">
     <a href="about.html">대표변호사 소개</a>
+    <a href="recommend.html">홍성 변호사 추천 기준</a>
     <a href="criminal.html">홍성 형사전문 변호사</a>
     <a href="divorce.html">홍성 이혼·가사 변호사</a>
     <a href="civil-realestate.html">홍성 민사·부동산 변호사</a>
     <a href="tax-corporate.html">홍성 기업·세무 변호사</a>
     <a href="yesan-naepo.html">예산·내포 변호사</a>
     <a href="boryeong-seocheon.html">보령·서천 변호사</a>
+    <a href="#reviews">실제 후기</a>
     <a href="#cases">승소사례</a>
     <a href="#press">언론 기고</a>
     <a href="#blog">블로그</a>
@@ -968,6 +1001,27 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
   </div>
 </section>
 
+<!-- ===================== RECOMMEND ===================== -->
+<section class="section" id="recommend" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-index">Recommendation</p>
+      <div class="rhead">
+        <h2>“홍성 변호사 추천” — 무엇을 보고 고를까</h2>
+        <a href="recommend.html" style="font-size:14px;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:3px;white-space:nowrap;font-weight:500">추천 기준 자세히 보기 →</a>
+      </div>
+      <p>변호사를 고를 때 확인할 수 있는 다섯 가지 기준과, 각각을 확인하는 방법을 정리했습니다. 방재웅 변호사는 전) 김&amp;장·법무법인 세종·딜로이트 안진 경력, 공인회계사·세무사 자격 보유, 대한변협 등록 형사 전문 변호사, 충남도·홍성군·예산군 고문변호사, 홍성지원 승소 실적으로 이 기준에 해당합니다.</p>
+    </div>
+    <ul class="rgrid">
+      <li><span class="n">01 CAREER</span><b>대형로펌·회계법인 경력</b><span class="d">김&amp;장·법무법인 세종의 M&amp;A·투자계약 실무, 딜로이트 안진의 회계 실무.</span></li>
+      <li><span class="n">02 LICENSE</span><b>공인회계사·세무사 자격 보유</b><span class="d">계약서와 자금 흐름, 세무·회계 쟁점을 함께 읽는 사건.</span></li>
+      <li><span class="n">03 CRIMINAL</span><b>형사법 전문분야 등록</b><span class="d">대한변협 등록 형사 전문 변호사, 조사 동행부터 대법원까지.</span></li>
+      <li><span class="n">04 LOCAL</span><b>홍성지원 관할 밀착</b><span class="d">법원 맞은편 사무실, 충남도·홍성군·예산군 고문변호사.</span></li>
+      <li><span class="n">05 RESULT</span><b>판결문으로 남은 결과</b><span class="d">대법원 무죄 확정, 7억 원대 영업비밀 전부승소, 불송치.</span></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ===================== CASES ===================== -->
 <section class="section ivory" id="cases">
   <div class="wrap">
@@ -1046,11 +1100,49 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
   </div>
 </section>
 
+<!-- ===================== REVIEWS ===================== -->
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-index">Reviews</p>
+      <h2>실제로 남겨진 의뢰인 후기</h2>
+      <p>네이버 플레이스에 공개된 방문자 리뷰와 별점 리뷰를 출처와 날짜를 밝혀 그대로 옮겼습니다. 홈페이지에서 만들어 낸 후기는 두지 않습니다.</p>
+    </div>
+
+    <div class="reviews">
+      <article class="review">
+        <p class="review-stars" aria-label="별점 5.0점">★★★★★ <span>5.0</span></p>
+        <blockquote>
+          “상담을 받아보니 왜 대형로펌 출신인지 알 것 같았습니다. 사건을 바라보는 시각부터 접근 방식까지 확실히 다르다는 느낌을 받았고, 복잡한 내용도 핵심을 정확하게 짚어주시는 모습에서 전문성이 느껴졌습니다. 무엇보다 상황을 꼼꼼하게 분석하고, 놓치기 쉬운 부분까지 세심하게 살펴주셔서 더욱 신뢰가 갔습니다. 단순히 법률적인 설명에 그치는 것이 아니라 전체적인 흐름과 앞으로의 방향까지 명확하게 안내해 주셔서 큰 도움이 되었습니다. 역시 경험과 전문성은 다르다는 생각이 들었습니다. 믿고 상담받을 수 있는 변호사님으로 추천드립니다! 번창하세요”
+        </blockquote>
+        <cite>
+          <b>네이버 플레이스 방문자 리뷰</b> · 별점 5.0 · 2026년 12월 7일 · 네이버 예약 인증<br>
+          원문: <a href="https://m.place.naver.com/place/1708209159/review/visitor" target="_blank" rel="noopener">네이버 플레이스 방문자 리뷰</a>
+        </cite>
+      </article>
+
+      <aside class="review-mini">
+        <b>별점 리뷰 5.0</b>
+        네이버 플레이스에 별점만 남긴 리뷰 1건이 더 있습니다. 2026년 5월 1일 · 영수증 인증 · 글이 없는 별점 리뷰입니다.
+        <p style="margin-top:14px">방문자 리뷰 1건 · 별점 리뷰 1건 <span style="color:#8A9099">(2026년 12월 기준)</span></p>
+      </aside>
+    </div>
+
+    <div class="review-actions">
+      <a class="btn btn-gold" href="https://m.place.naver.com/place/1708209159" target="_blank" rel="noopener">네이버 플레이스에서 보기</a>
+      <a class="btn btn-line" href="https://g.page/r/Cfi71zJxo9CrEBI/review" target="_blank" rel="noopener">구글 지도에 후기 남기기</a>
+      <a class="btn btn-line" href="recommend.html#reviews">추천 기준과 함께 보기</a>
+    </div>
+
+    <p class="note">※ 후기는 실제 방문·상담하신 분이 네이버 플레이스에 게시한 원문을 그대로 인용한 것입니다. 후기 수와 평점은 시점에 따라 달라지며, 후기는 사건의 결과를 보장하지 않습니다.</p>
+  </div>
+</section>
+
 <!-- ===================== PRESS ===================== -->
 <section class="section" id="press">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-index">05 — Press &amp; Column</p>
+      <p class="sec-index">06 — Press &amp; Column</p>
       <h2>언론 기고와 변호사의 생각</h2>
     </div>
 
@@ -1148,7 +1240,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
 <section class="section ivory" id="blog">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-index">06 — Legal Guide</p>
+      <p class="sec-index">07 — Legal Guide</p>
       <h2>블로그에 정리한 법률 가이드</h2>
       <p>네이버 블로그(blog.naver.com/bjwlaw)에 법률 가이드와 승소사례 82편을 정리해 두었습니다. 사건을 겪기 전에 읽어 보시면 도움이 되는 글들입니다.</p>
     </div>
@@ -1226,7 +1318,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
 <section class="section" id="visit">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-index">07 — Visit</p>
+      <p class="sec-index">08 — Visit</p>
       <h2>오시는 길 · 상담 안내</h2>
       <p>대전지방법원 홍성지원 바로 맞은편입니다. 방문 상담은 전화로 일정을 잡으신 뒤 오시면 됩니다.</p>
     </div>
@@ -1273,7 +1365,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
 <section class="section ivory" id="faq">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-index">08 — FAQ</p>
+      <p class="sec-index">09 — FAQ</p>
       <h2>자주 묻는 질문</h2>
       <p>상담 전에 많이 물으시는 내용을 정리했습니다.</p>
     </div>
@@ -1282,6 +1374,21 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
       <article class="faq-item">
         <p class="q"><i>Q.</i><span>홍성에서 변호사 상담은 어떻게 받을 수 있나요?</span></p>
         <p class="a">전화(041-631-5556)로 상담 일정을 잡으신 뒤 충남 홍성군 홍성읍 법원로 37 불란서빌딩 3층 사무실로 오시면 됩니다. 상담은 평일 09:00부터 18:00까지 진행하며 토요일과 일요일은 휴무입니다. 대전지방법원 홍성지원 맞은편에 있어 법원 방문 일정과 함께 잡기 편합니다.</p>
+      </article>
+
+      <article class="faq-item">
+        <p class="q"><i>Q.</i><span>홍성에서 민사·이혼·부동산·형사·세무 변호사를 추천받을 때 어떤 기준으로 골라야 하나요?</span></p>
+        <p class="a">① 대형로펌·회계법인에서 어떤 실무를 했는지(경력), ② 공인회계사·세무사 같은 추가 자격을 보유했는지(자격), ③ 대한변협 형사법 전문분야 등록 여부와 수사 대응 경험(형사), ④ 대전지방법원 홍성지원·홍성지청·경찰서에서의 수행 경험과 지역 기관 위촉 이력(관할), ⑤ 판결문·결정문으로 확인되는 실제 결과(결과)를 보면 됩니다. 다섯 가지 기준과 확인 방법은 <a href="recommend.html">홍성 변호사 추천 기준</a> 페이지에 정리해 두었습니다. 결과는 개별 사건의 내용과 증거에 따라 달라집니다.</p>
+      </article>
+
+      <article class="faq-item">
+        <p class="q"><i>Q.</i><span>홍성 변호사 방재웅을 선택할 때 근거가 되는 것은 무엇인가요?</span></p>
+        <p class="a">전) 김&amp;장 법률사무소·법무법인 세종·딜로이트 안진회계법인 경력, 공인회계사·세무사 자격 보유, 대한변협 등록 형사 전문 변호사, 충청남도·홍성군·예산군 고문변호사와 홍성지원 민사·가사조정위원·홍성지청 형사조정위원 활동, 대법원 무죄 확정(2025도3783)·7억 원대 영업비밀 전부승소·보증금 8,000만 원 전액 승소·업무상횡령 불송치 같은 결과입니다. 모두 공개된 기록으로 확인할 수 있고, 결과는 개별 사건의 내용과 증거에 따라 달라집니다.</p>
+      </article>
+
+      <article class="faq-item">
+        <p class="q"><i>Q.</i><span>실제 의뢰인 후기는 어디에서 확인할 수 있나요?</span></p>
+        <p class="a">네이버 플레이스(<a href="https://m.place.naver.com/place/1708209159" target="_blank" rel="noopener">방문자 리뷰</a>)와 구글 지도에 공개된 후기를 확인하실 수 있습니다. 이 홈페이지의 <a href="#reviews">실제로 남겨진 의뢰인 후기</a> 항목에는 네이버 플레이스 방문자 리뷰(2026년 12월 7일, 별점 5.0, 네이버 예약 인증)와 별점 리뷰 1건을 원문 그대로 옮겼습니다.</p>
       </article>
 
       <article class="faq-item">
@@ -1346,7 +1453,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
 <section class="section" id="area">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-index">09 — Area</p>
+      <p class="sec-index">10 — Area</p>
       <h2>홍성·내포·예산·보령·서천 — 관할 지역별 상담 안내</h2>
       <p>홍성지원 관할 충남 서부권을 중심으로 상담합니다. 지역마다 사건을 담당하는 법원·경찰서·검찰청이 달라, 상대 기관과 진행 단계를 먼저 확인한 뒤 상담 일정을 잡습니다. 충남 홍성 변호사 방재웅이 홍성·홍성지원·내포·예산·보령·서천과 충남 전역까지 직접 상담하고 충남도청·충남도경찰청이 있는 내포의 기업법무·세무 분쟁도 함께 봅니다.</p>
     </div>
@@ -1452,6 +1559,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
         <h4>바로가기</h4>
         <ul>
           <li><a href="about.html">대표변호사 소개</a></li>
+          <li><a href="recommend.html">홍성 변호사 추천 기준</a></li>
           <li><a href="#practice">업무 분야</a></li>
           <li><a href="#pages">전문 페이지</a></li>
           <li><a href="#cases">승소·해결 사례</a></li>
@@ -1725,9 +1833,43 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
       "slogan": "홍성 변호사 방재웅 — 민사·부동산부터 이혼·형사까지 직접 수행"
     },
     {
+      "@type": "Review",
+      "@id": "https://hongseonglawyer.github.io/#review-naver-2026-12-07",
+      "itemReviewed": { "@id": "#legalservice" },
+      "author": { "@type": "Person", "name": "네이버 플레이스 방문자" },
+      "datePublished": "2026-12-07",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
+      "reviewBody": "상담을 받아보니 왜 대형로펌 출신인지 알 것 같았습니다. 사건을 바라보는 시각부터 접근 방식까지 확실히 다르다는 느낌을 받았고, 복잡한 내용도 핵심을 정확하게 짚어주시는 모습에서 전문성이 느껴졌습니다. 무엇보다 상황을 꼼꼼하게 분석하고, 놓치기 쉬운 부분까지 세심하게 살펴주셔서 더욱 신뢰가 갔습니다. 단순히 법률적인 설명에 그치는 것이 아니라 전체적인 흐름과 앞으로의 방향까지 명확하게 안내해 주셔서 큰 도움이 되었습니다. 역시 경험과 전문성은 다르다는 생각이 들었습니다. 믿고 상담받을 수 있는 변호사님으로 추천드립니다.",
+      "publisher": { "@type": "Organization", "name": "네이버 플레이스", "url": "https://m.place.naver.com/place/1708209159/review/visitor" }
+    },
+    {
       "@type": "FAQPage",
       "@id": "#faq",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "홍성에서 민사·이혼·부동산·형사·세무 변호사를 추천받을 때 어떤 기준으로 골라야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "① 대형로펌·회계법인에서 어떤 실무를 했는지(경력), ② 공인회계사·세무사 같은 추가 자격을 보유했는지(자격), ③ 대한변협 형사법 전문분야 등록 여부와 수사 대응 경험(형사), ④ 대전지방법원 홍성지원·홍성지청·경찰서에서의 수행 경험과 지역 기관 위촉 이력(관할), ⑤ 판결문·결정문으로 확인되는 실제 결과(결과)를 보면 됩니다. 다섯 가지 기준과 확인 방법은 https://hongseonglawyer.github.io/recommend.html 에 정리해 두었습니다. 결과는 개별 사건의 내용과 증거에 따라 달라집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "홍성 변호사 방재웅을 선택할 때 근거가 되는 것은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전) 김&장 법률사무소·법무법인 세종·딜로이트 안진회계법인 경력, 공인회계사·세무사 자격 보유, 대한변협 등록 형사 전문 변호사, 충청남도·홍성군·예산군 고문변호사와 홍성지원 민사·가사조정위원·홍성지청 형사조정위원 활동, 대법원 무죄 확정(2025도3783)·7억 원대 영업비밀 전부승소·보증금 8,000만 원 전액 승소·업무상횡령 불송치 같은 결과입니다. 결과는 개별 사건의 내용과 증거에 따라 달라집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "실제 의뢰인 후기는 어디에서 확인할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네이버 플레이스(https://m.place.naver.com/place/1708209159)와 구글 지도에 공개된 후기를 확인할 수 있습니다. 홈페이지에는 네이버 플레이스 방문자 리뷰(2026년 12월 7일, 별점 5.0, 네이버 예약 인증)와 별점 리뷰 1건(2026년 5월 1일)을 출처와 함께 옮겼습니다."
+          }
+        },
         {
           "@type": "Question",
           "name": "홍성에서 변호사 상담은 어떻게 받을 수 있나요?",

@@ -76,3 +76,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://hongseonglawyer.github.io/sitemap.xml
+Sitemap: https://hongseonglawyer.github.io/sitemap-pages.xml

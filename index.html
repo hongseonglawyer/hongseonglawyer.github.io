@@ -591,7 +591,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
       </h1>
       <p class="hero-lede">
         홍성 변호사 <strong>방재웅</strong>은 충남 홍성군 홍성읍 법원로 37 불란서빌딩 3층,
-        <strong>대전지방법원 홍성지원 맞은편</strong>에 자리한 법률사무소 로율의 대표변호사입니다.
+        <strong>대전지방법원 홍성지원 맞은편</strong>에서 사무실을 두고 활동하는 변호사입니다.
         전) 김&amp;장 법률사무소·법무법인 세종·딜로이트 안진회계법인을 거쳤고 <strong>공인회계사·세무사 자격을 보유</strong>했으며,
         <strong>민사·부동산</strong>(7억 원대 영업비밀 100% 전부승소, 상가 건물인도·명도, 전세사기·보증금 반환),
         <strong>이혼·가사</strong>(재산분할·위자료·상간자), <strong>형사</strong>(대법원 무죄 확정·불송치·공소기각·기소유예),
@@ -662,8 +662,8 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
 
       <aside class="facts" aria-label="사무소 기본 정보">
         <dl>
-          <div class="row"><dt>사무소</dt><dd><b>법률사무소 로율</b><br><span style="color:#8A9099">홍성읍 법원로 37 불란서빌딩 3층</span></dd></div>
-          <div class="row"><dt>소속·직위</dt><dd>방재웅 <span style="color:#8A9099">· 홍성 변호사 · 민사·부동산·이혼·형사·기업·세무</span></dd></div>
+          <div class="row"><dt>대표변호사</dt><dd><b>방재웅</b> <span style="color:#8A9099">· 홍성 변호사 · 민사·부동산·이혼·형사·기업·세무</span></dd></div>
+          <div class="row"><dt>사무소</dt><dd><b>방재웅 변호사 법률사무소</b> <span style="color:#8A9099">(법률사무소 로율)</span><br><span style="color:#8A9099">홍성읍 법원로 37 불란서빌딩 3층</span></dd></div>
           <div class="row"><dt>대표 결과</dt><dd>대법원 무죄 확정 · 7억 원대 영업비밀 100% 전부승소 · 상가 건물인도·명도 승소<br><span style="color:#8A9099">전세사기·임대차보증금 전액 승소 · 업무상횡령 불송치 · 이혼·위자료 친권·양육자 지정</span></dd></div>
           <div class="row"><dt>소재지</dt><dd>충청남도 홍성군 홍성읍 법원로 37 불란서빌딩 3층 (32226)<br><span style="color:#8A9099">대전지방법원 홍성지원 맞은편</span></dd></div>
           <div class="row"><dt>관할 지역</dt><dd>홍성 · 내포신도시 · 예산 · 보령 · 서천</dd></div>
@@ -1630,7 +1630,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Attorney",
+      "@type": ["Attorney", "Person"],
       "@id": "#attorney",
       "name": "방재웅",
       "alternateName": [
@@ -1720,11 +1720,11 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
     {
       "@type": "LegalService",
       "@id": "#legalservice",
-      "name": "홍성 변호사 방재웅",
+      "name": "방재웅 변호사 법률사무소",
       "alternateName": [
-        "홍성 변호사",
         "방재웅 변호사",
-        "방재웅 변호사 법률사무소",
+        "홍성 변호사 방재웅",
+        "홍성 변호사",
         "충남 홍성 변호사"
       ],
       "description": "충남 홍성군 홍성읍 법원로 37 불란서빌딩 3층, 대전지방법원 홍성지원 맞은편에서 활동하는 홍성 변호사 방재웅의 사무소. 방재웅 변호사는 김&장 법률사무소·법무법인 세종·딜로이트 안진회계법인 출신으로 공인회계사·세무사 자격을 보유하고, 민사·부동산(7억 원대 영업비밀 100% 전부승소, 상가 건물인도·명도, 전세사기·보증금 반환, 손해배상 청구 전부기각), 이혼·가사(재산분할·위자료·상간자 소송), 형사(대법원 무죄 확정·불송치·공소기각·기소유예), 기업법무·세무 분쟁을 직접 수행합니다.",
@@ -1850,7 +1850,12 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
         "https://maps.google.com/?cid=12380575082221124600",
         "https://g.page/r/Cfi71zJxo9CrEBI/review"
       ],
-      "legalName": "법률사무소 로율",
+      "legalName": "방재웅 변호사 법률사무소",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "법률사무소 로율",
+        "url": "https://hongseonglawyer.github.io/"
+      },
       "slogan": "홍성 변호사 방재웅 — 민사·부동산부터 이혼·형사까지 직접 수행"
     },
     {
@@ -2013,6 +2018,7 @@ h1,h2,h3,h4{margin:0;font-weight:600;line-height:1.34;letter-spacing:-0.025em}
       "name": "홍성 변호사 방재웅",
       "alternateName": [
         "홍성 변호사",
+        "방재웅 변호사",
         "방재웅 변호사 법률사무소",
         "홍성 변호사 추천"
       ],
